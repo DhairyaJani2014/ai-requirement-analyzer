@@ -1,0 +1,44 @@
+requirement,module,type
+User can register on the platform,Authentication,Functional
+User can login with email and password,Authentication,Functional
+User can logout from the system,Authentication,Functional
+User can reset forgotten password,Authentication,Functional
+User can update profile information,Authentication,Functional
+User can search for products,Product,Functional
+User can view product details,Product,Functional
+User can filter products by category,Product,Functional
+User can sort products by price,Product,Functional
+Admin can add new products,Product,Functional
+User can add items to cart,Cart,Functional
+User can remove items from cart,Cart,Functional
+User can update item quantity in cart,Cart,Functional
+User can view cart summary,Cart,Functional
+User can save items for later,Cart,Functional
+User can pay online using credit card,Payment,Functional
+User can pay using UPI,Payment,Functional
+User can view payment history,Payment,Functional
+User can download payment receipt,Payment,Functional
+System should support multiple payment methods,Payment,Functional
+User can place an order,Order,Functional
+User can track order status,Order,Functional
+User can cancel an order,Order,Functional
+User can view order history,Order,Functional
+Admin can update order status,Order,Functional
+System should respond within 2 seconds,Non-Functional,Non-Functional
+System should be available 24/7,Non-Functional,Non-Functional
+System should handle 1000 concurrent users,Non-Functional,Non-Functional
+All passwords must be encrypted,Non-Functional,Non-Functional
+System should work on mobile and desktop,Non-Functional,Non-Functional
+User can login with Google account,Authentication,Functional
+User can enable two factor authentication,Authentication,Functional
+Admin can manage user roles and permissions,Authentication,Functional
+User can write product reviews,Product,Functional
+User can add products to wishlist,Product,Functional
+User can apply coupon code to cart,Cart,Functional
+User can request refund for order,Payment,Functional
+System should send order confirmation email,Order,Functional
+System should load pages within 3 seconds,Non-Functional,Non-Functional
+User data should be backed up daily,Non-Functional,Non-Functional
+System should support Hindi and English language,Non-Functional,Non-Functional
+Application should work offline in limited mode,Non-Functional,Non-Functional
+System should send alerts for suspicious activity,Non-Functional,Non-Functional
